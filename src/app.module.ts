@@ -1,0 +1,13 @@
+import { Module } from '@nestjs/common';
+import { ProductModule } from './product/product.module';
+import { AuthModule } from './auth/auth.module';
+
+
+
+@Module({
+  imports: [ProductModule, AuthModule],
+  controllers: [],
+  providers: [],
+  exports: []
+})
+export class AppModule {}
